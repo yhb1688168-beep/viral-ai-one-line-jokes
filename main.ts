@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "I asked an AI to tell me a joke about AI, and it said, 'I'm still learning humour' — the first honest thing a chatbot has ever told me.";
+const LINE = "I asked an AI to tell me a joke about AI, and it said, 'I'm still learning humour' — the first honest thing a chatbot has ever told anyone.";
 const MAX_CHARS = 280;
 
 const text = LINE.trim();
